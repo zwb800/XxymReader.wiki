@@ -1,4 +1,4 @@
-只有一个setCallback方法，示例如下：
+只有一个setCallback方法，示例如下
 ```java
 player.setCallback(new PlayerCallBack() {
             @Override
